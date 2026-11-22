@@ -38,11 +38,9 @@
  "captions": {
   "mode": "word",
   "case": "lower",
-  "size": 104,
+  "size": 64,
   "y": 1250,
-  "accent_bg": "#E7E1DB",
-  "shadow": "strong",
-  "box": "#964B53"
+  "shadow": "strong"
  },
  "fonts": {
   "head": {

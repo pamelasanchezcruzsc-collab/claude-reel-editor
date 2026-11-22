@@ -192,14 +192,16 @@ for i, c in enumerate(edit.get("cards", [])):
     elif kind == "card":
         rows = c.get("rows", [])
         rt = c.get("row_times") or [a + 0.45 + 0.35 * j for j in range(len(rows))]
-        front.append(f'<div id="{cid}" class="card{" glass" if c.get("glass") else ""}"{f' style="top:{c["y"]}px"' if c.get("y") is not None else ""}><div class="ch" style="background:{MAIN};{font("head", 40)}"><i></i>{esc(case(c.get("title", "")))}</div>'
+        PL = c.get("plain")                     # "plain": true = just the bullet points over the video: no box, no header, no pop
+        front.append(f'<div id="{cid}" class="card{" glass" if c.get("glass") else ""}{" plain" if PL else ""}"{f' style="top:{c["y"]}px"' if c.get("y") is not None else ""}><div class="ch" style="background:{MAIN};{font("head", 40)}"><i></i>{esc(case(c.get("title", "")))}</div>'
                      + "".join(f'<div class="cr" id="{cid}r{j}" style="{font("body", 50)};color:{MAIN}"><b style="background:{POP}"></b>{esc(case(r))}</div>' for j, r in enumerate(rows)) + "</div>")
         show(f"#{cid}", a, b)
-        js.append(f'tl.fromTo("#{cid}",{{y:-160,scale:0.85,rotation:-3}},{{y:0,scale:1,rotation:-1.5,duration:0.5,ease:"back.out(1.6)"}},{q(a)});')
+        if not PL: js.append(f'tl.fromTo("#{cid}",{{y:-160,scale:0.85,rotation:-3}},{{y:0,scale:1,rotation:-1.5,duration:0.5,ease:"back.out(1.6)"}},{q(a)});')
         for j, t in enumerate(rt):
-            js.append(f'tl.fromTo("#{cid}r{j}",{{autoAlpha:0,x:-60}},{{autoAlpha:1,x:0,duration:0.3,ease:"back.out(2)"}},{q(t)});')
-            sfx("pop", t, -16, "lots")
-        sfx("swish", a - 0.05, -13)
+            js.append(f'tl.fromTo("#{cid}r{j}",{{autoAlpha:0,x:-60}},{{autoAlpha:1,x:0,duration:0.3,ease:"back.out(2)"}},{q(t)});' if not PL else
+                      f'tl.fromTo("#{cid}r{j}",{{autoAlpha:0,y:14}},{{autoAlpha:1,y:0,duration:0.35,ease:"power2.out"}},{q(t)});')
+            if not PL: sfx("pop", t, -16, "lots")
+        if not PL: sfx("swish", a - 0.05, -13)
     elif kind == "tag":
         front.append(f'<div id="{cid}" class="tagw" style="top:{c.get("y", 300)}px"><span class="tag{" glass" if c.get("glass") else ""}" style="background:{c.get("color", POP)};{font("head", 58)}">{esc(case(c["text"]))}</span></div>')
         show(f"#{cid}", a, b)
@@ -362,6 +364,10 @@ html, body {{ margin: 0; background: #000; overflow: hidden; }}
 .pf {{ position: absolute; left: 190px; top: 560px; width: 700px; height: 1240px; overflow: hidden; border: 12px solid #fff; border-radius: 34px; box-shadow: 0 30px 70px rgba(0,0,0,.28); }}
 .pf video {{ width: 100%; height: 100%; object-fit: cover; display: block; }}
 .glass {{ background: rgba(28,22,34,.34) !important; backdrop-filter: blur(22px) saturate(1.4); -webkit-backdrop-filter: blur(22px) saturate(1.4); border: 1.5px solid rgba(255,255,255,.55); box-shadow: 0 20px 60px rgba(0,0,0,.18), inset 0 1px 0 rgba(255,255,255,.6); }}
+.card.plain {{ background: none; box-shadow: none; border-radius: 0; }}
+.card.plain .ch {{ display: none; }}
+.card.plain .cr {{ height: 72px; border-bottom: none; color: #fff !important; font-size: 44px !important; text-shadow: 0 0 3px rgba(0,0,0,.6), 0 0 12px rgba(0,0,0,.45), 0 3px 26px rgba(0,0,0,.55); }}
+.card.plain .cr b {{ width: 16px; height: 16px; box-shadow: 0 0 8px rgba(0,0,0,.4); }}
 .card.glass .cr {{ color: #fff !important; border-bottom-color: rgba(255,255,255,.25); }}
 .cap {{ position: absolute; left: 60px; right: 60px; text-align: center; line-height: 1.02; letter-spacing: -.02em; text-shadow: {CAP_SHADOW}; }}
 .cap .acc {{ text-shadow: 0 0 2px rgba(0,0,0,.25), 0 3px 22px rgba(0,0,0,.5); }}   /* accent colour stays readable over white screens, no outline */
