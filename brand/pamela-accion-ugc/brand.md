@@ -52,3 +52,4 @@ Instagram y TikTok · 1080p · versión CapCut activada (vive en España).
 - Subtítulos con sombra fuerte (`captions.shadow: "strong"`, sin contorno): el crema se perdía sobre atardeceres, arena y cielo claro.
 - Audio: su micro de solapa graba limpio (≈ -60 dB de ruido). Usar siempre `clean_audio.sh --no-denoise`: el quitarruidos le deja un sonido raro. No poner dos pops a la vez (sticker que entra con un rótulo: "sfx": false).
 - Rótulos (tag) y tarjetas cuando sale a cámara: a la altura del pecho (tag y≈1030, card y≈930 con "quiet": true), nunca a la altura de la boca/barbilla (los punch-ins acercan la cara).
+- Formato yapping: header fijo arriba con la pregunta-gancho, cortes secos a 1.1x, zooms alternos, subtítulos con caja burdeos ("captions.box": "#964B53") cuando lleva ropa clara; máximo 3-4 gráficos.

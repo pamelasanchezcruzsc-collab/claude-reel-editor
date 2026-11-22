@@ -47,6 +47,9 @@ CAP_PX, CAP_Y = CAPS.get("size", 96), CAPS.get("y", 1250)
 # brand.json captions.accent_bg: a soft colour panel behind accent words, for a dark accent colour over busy/dark clothing
 ACC_BG_CSS = (f".cap .acc {{ background: {CAPS['accent_bg']}; padding: .02em .22em .08em; border-radius: .18em; "
               f"text-shadow: none; box-shadow: 0 6px 22px rgba(0,0,0,.28); }}") if CAPS.get("accent_bg") else ""
+# brand.json captions.box: a solid brand-colour pill behind every (non-accent) caption word: the yapping look, readable over light clothes
+ACC_BG_CSS += (f".cap span:not(.acc) {{ background: {CAPS['box']}; padding: .04em .24em .1em; border-radius: .2em; text-shadow: none; "
+               f"box-shadow: 0 6px 22px rgba(0,0,0,.28); }}") if CAPS.get("box") else ""
 # brand.json captions.shadow "strong": a denser (still outline-free) shadow for light captions over bright sky/sand/sunsets
 CAP_SHADOW = ("0 0 3px rgba(0,0,0,.6), 0 0 12px rgba(0,0,0,.45), 0 3px 26px rgba(0,0,0,.55)" if CAPS.get("shadow") == "strong"
               else "0 2px 14px rgba(0,0,0,.3)")
