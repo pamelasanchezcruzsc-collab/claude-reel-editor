@@ -25,6 +25,8 @@ edit.json (written by auto_edit.py, then Claude marks accents and adds cards):
                                                      images: {"images": ["a.png", ...]} and the slots are filled for you.
      follow {words: [{text, accent}], framing: "wide"}   caption-camera-follow in brand colours/font: one sentence
                                                      written word by word across a camera that pulls back (hook moments)
+  More types (polaroid, handwrite, highlight, notes, chat, moodboard, magazine, planner, photos, index): see effects.py.
+  Any card: "quiet": true hides the captions while it shows.
   Any card: "glass": true gives the frosted liquid-glass look (card, tag).
   Image paths: relative to the reel folder, or to ~/reels/assets/, or absolute.
 """
@@ -145,6 +147,11 @@ def show(sel, a, b, fade=0.18):
     js.append(f'tl.set("{sel}",{{autoAlpha:1}},{q(a)});tl.to("{sel}",{{autoAlpha:0,duration:{fade}}},{q(b - fade)});')
 
 # ---- camera punch-ins ---------------------------------------------------------------------------------------------
+import effects as FX                             # extra card types (polaroid, notes, chat, moodboard, magazine ...)
+HOLD = [(k["start"], k["end"]) for k in edit.get("cards", []) if k["type"] in ("moodboard", "magazine", "photos") and k.get("cutout", True)]
+edit["punch"] = [p for p in edit.get("punch", []) if not any(h0 - 0.3 <= (p[0] if isinstance(p, list) else p) <= h1 for h0, h1 in HOLD)]
+for h0, h1 in HOLD:                              # a cut-out speaker must line up with the 1x camera underneath
+    js.append(f'tl.to("#cam",{{scale:1,duration:0.15,overwrite:"auto"}},{q(max(h0 - 0.15, 0))});')
 for k, t in enumerate(edit.get("punch", [])):   # [t, scale] forces a zoom level (e.g. a spoken "zoom in")
     t, z = t if isinstance(t, list) else (t, 1.0 if k % 2 else 1.07)
     js.append(f'tl.to("#cam",{{scale:{z},duration:0.22,ease:"power3.out",overwrite:"auto"}},{q(t)});')
@@ -292,6 +299,9 @@ for i, c in enumerate(edit.get("cards", [])):
                      f'data-variable-values="{vals}" data-start="{q(a)}" data-duration="{q(dur)}" data-track-index="{40 + i}" '
                      f'style="position:absolute;inset:0;width:{W}px;height:{H}px"></div>')
         quiet.append((a, b)); sfx("sparkle", a, -12)
+    elif kind in FX.KINDS:
+        FX.render(kind, c, i, a, b, dict(front=front, mid=mid, js=js, quiet=quiet, show=show, sfx=sfx, q=q, font=font, esc=esc,
+                  img=img, MAIN=MAIN, POP=POP, LIGHT=LIGHT, reel=reel, proj=proj, cam_hold=lambda a0, b0: None))
     else:
         print(f"warning: unknown card type {kind!r} - skipped")
 
@@ -329,6 +339,8 @@ doc = f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8" />
 <style>
 {chr(10).join(font_css)}
+{FX.fonts_css(proj, HOME)}
+{FX.css(MAIN, POP, LIGHT)}
 html, body {{ margin: 0; background: #000; overflow: hidden; }}
 #stage {{ position: relative; width: {W}px; height: {H}px; overflow: hidden; }}
 #cam {{ position: absolute; inset: 0; transform-origin: 50% 38%; }}
