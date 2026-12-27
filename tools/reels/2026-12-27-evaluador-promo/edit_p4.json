@@ -1,0 +1,1904 @@
+{
+ "captions": [
+  {
+   "start": 0.32,
+   "end": 0.48,
+   "words": [
+    {
+     "text": "No",
+     "t": 0.32,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 0.48,
+   "end": 1.12,
+   "words": [
+    {
+     "text": "necesitáis",
+     "t": 0.48,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 1.12,
+   "end": 1.52,
+   "words": [
+    {
+     "text": "escribir",
+     "t": 1.12,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 1.52,
+   "end": 1.68,
+   "words": [
+    {
+     "text": "a",
+     "t": 1.52,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 1.68,
+   "end": 1.84,
+   "words": [
+    {
+     "text": "más",
+     "t": 1.68,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 1.84,
+   "end": 2.24,
+   "words": [
+    {
+     "text": "marcas",
+     "t": 1.84,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 2.24,
+   "end": 2.8,
+   "words": [
+    {
+     "text": "necesitáis",
+     "t": 2.24,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 2.8,
+   "end": 3.12,
+   "words": [
+    {
+     "text": "escribir",
+     "t": 2.8,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 3.12,
+   "end": 3.28,
+   "words": [
+    {
+     "text": "pues",
+     "t": 3.12,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 3.28,
+   "end": 3.44,
+   "words": [
+    {
+     "text": "a",
+     "t": 3.28,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 3.44,
+   "end": 3.52,
+   "words": [
+    {
+     "text": "las",
+     "t": 3.44,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 3.52,
+   "end": 3.68,
+   "words": [
+    {
+     "text": "que",
+     "t": 3.52,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 3.68,
+   "end": 3.92,
+   "words": [
+    {
+     "text": "tienen",
+     "t": 3.68,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 3.92,
+   "end": 4.56,
+   "words": [
+    {
+     "text": "sentido",
+     "t": 3.92,
+     "accent": true
+    }
+   ]
+  },
+  {
+   "start": 4.56,
+   "end": 4.64,
+   "words": [
+    {
+     "text": "O",
+     "t": 4.56,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 4.64,
+   "end": 4.72,
+   "words": [
+    {
+     "text": "sea",
+     "t": 4.64,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 4.72,
+   "end": 4.88,
+   "words": [
+    {
+     "text": "tú",
+     "t": 4.72,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 4.88,
+   "end": 5.12,
+   "words": [
+    {
+     "text": "Sabes",
+     "t": 4.88,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 5.12,
+   "end": 5.2,
+   "words": [
+    {
+     "text": "lo",
+     "t": 5.12,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 5.2,
+   "end": 5.36,
+   "words": [
+    {
+     "text": "que",
+     "t": 5.2,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 5.36,
+   "end": 5.52,
+   "words": [
+    {
+     "text": "es",
+     "t": 5.36,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 5.52,
+   "end": 6.0,
+   "words": [
+    {
+     "text": "investigar",
+     "t": 5.52,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 6.0,
+   "end": 6.24,
+   "words": [
+    {
+     "text": "una",
+     "t": 6.0,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 6.24,
+   "end": 6.8,
+   "words": [
+    {
+     "text": "marca",
+     "t": 6.24,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 6.8,
+   "end": 7.12,
+   "words": [
+    {
+     "text": "Sobre",
+     "t": 6.8,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 7.12,
+   "end": 7.28,
+   "words": [
+    {
+     "text": "todo",
+     "t": 7.12,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 7.28,
+   "end": 7.36,
+   "words": [
+    {
+     "text": "el",
+     "t": 7.28,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 7.36,
+   "end": 7.52,
+   "words": [
+    {
+     "text": "tema",
+     "t": 7.36,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 7.52,
+   "end": 7.6,
+   "words": [
+    {
+     "text": "de",
+     "t": 7.52,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 7.6,
+   "end": 7.68,
+   "words": [
+    {
+     "text": "la",
+     "t": 7.6,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 7.68,
+   "end": 8.16,
+   "words": [
+    {
+     "text": "biblioteca",
+     "t": 7.68,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 8.16,
+   "end": 8.32,
+   "words": [
+    {
+     "text": "de",
+     "t": 8.16,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 8.32,
+   "end": 8.64,
+   "words": [
+    {
+     "text": "meta",
+     "t": 8.32,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 8.64,
+   "end": 8.72,
+   "words": [
+    {
+     "text": "O",
+     "t": 8.64,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 8.72,
+   "end": 8.8,
+   "words": [
+    {
+     "text": "sea",
+     "t": 8.72,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 8.8,
+   "end": 8.88,
+   "words": [
+    {
+     "text": "A",
+     "t": 8.8,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 8.88,
+   "end": 9.04,
+   "words": [
+    {
+     "text": "mí",
+     "t": 8.88,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 9.04,
+   "end": 9.28,
+   "words": [
+    {
+     "text": "eso",
+     "t": 9.04,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 9.28,
+   "end": 9.36,
+   "words": [
+    {
+     "text": "me",
+     "t": 9.28,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 9.36,
+   "end": 9.84,
+   "words": [
+    {
+     "text": "llevaba",
+     "t": 9.36,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 9.84,
+   "end": 9.92,
+   "words": [
+    {
+     "text": "un",
+     "t": 9.84,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 9.92,
+   "end": 10.64,
+   "words": [
+    {
+     "text": "montonazo",
+     "t": 9.92,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 10.64,
+   "end": 10.96,
+   "words": [
+    {
+     "text": "de",
+     "t": 10.64,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 10.96,
+   "end": 11.44,
+   "words": [
+    {
+     "text": "tiempo",
+     "t": 10.96,
+     "accent": true
+    }
+   ]
+  },
+  {
+   "start": 11.44,
+   "end": 11.52,
+   "words": [
+    {
+     "text": "O",
+     "t": 11.44,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 11.52,
+   "end": 11.76,
+   "words": [
+    {
+     "text": "sea",
+     "t": 11.52,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 11.76,
+   "end": 11.84,
+   "words": [
+    {
+     "text": "Me",
+     "t": 11.76,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 11.84,
+   "end": 12.24,
+   "words": [
+    {
+     "text": "metía",
+     "t": 11.84,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 12.24,
+   "end": 12.4,
+   "words": [
+    {
+     "text": "ahí",
+     "t": 12.24,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 12.4,
+   "end": 12.56,
+   "words": [
+    {
+     "text": "y",
+     "t": 12.4,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 12.56,
+   "end": 12.96,
+   "words": [
+    {
+     "text": "veía",
+     "t": 12.56,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 12.96,
+   "end": 13.12,
+   "words": [
+    {
+     "text": "y",
+     "t": 12.96,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 13.12,
+   "end": 13.76,
+   "words": [
+    {
+     "text": "cuántos",
+     "t": 13.12,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 13.76,
+   "end": 14.16,
+   "words": [
+    {
+     "text": "cuántos",
+     "t": 13.76,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 14.16,
+   "end": 14.64,
+   "words": [
+    {
+     "text": "anuncios",
+     "t": 14.16,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 14.64,
+   "end": 15.04,
+   "words": [
+    {
+     "text": "tiene",
+     "t": 14.64,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 15.04,
+   "end": 15.6,
+   "words": [
+    {
+     "text": "activos",
+     "t": 15.04,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 15.6,
+   "end": 15.76,
+   "words": [
+    {
+     "text": "y",
+     "t": 15.6,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 15.76,
+   "end": 16.24,
+   "words": [
+    {
+     "text": "filtra",
+     "t": 15.76,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 16.24,
+   "end": 16.4,
+   "words": [
+    {
+     "text": "por",
+     "t": 16.24,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 16.4,
+   "end": 16.8,
+   "words": [
+    {
+     "text": "activos",
+     "t": 16.4,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 16.8,
+   "end": 16.96,
+   "words": [
+    {
+     "text": "y",
+     "t": 16.8,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 16.96,
+   "end": 17.04,
+   "words": [
+    {
+     "text": "no",
+     "t": 16.96,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 17.04,
+   "end": 17.2,
+   "words": [
+    {
+     "text": "sé",
+     "t": 17.04,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 17.2,
+   "end": 17.44,
+   "words": [
+    {
+     "text": "qué",
+     "t": 17.2,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 17.44,
+   "end": 17.6,
+   "words": [
+    {
+     "text": "que",
+     "t": 17.44,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 17.6,
+   "end": 17.92,
+   "words": [
+    {
+     "text": "parece",
+     "t": 17.6,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 17.92,
+   "end": 18.0,
+   "words": [
+    {
+     "text": "que",
+     "t": 17.92,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 18.0,
+   "end": 18.41,
+   "words": [
+    {
+     "text": "no",
+     "t": 18.0,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 18.41,
+   "end": 18.57,
+   "words": [
+    {
+     "text": "Es",
+     "t": 18.41,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 18.57,
+   "end": 18.73,
+   "words": [
+    {
+     "text": "una",
+     "t": 18.57,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 18.73,
+   "end": 19.13,
+   "words": [
+    {
+     "text": "tontería",
+     "t": 18.73,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 19.13,
+   "end": 19.21,
+   "words": [
+    {
+     "text": "o",
+     "t": 19.13,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 19.21,
+   "end": 19.37,
+   "words": [
+    {
+     "text": "sea",
+     "t": 19.21,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 19.37,
+   "end": 19.53,
+   "words": [
+    {
+     "text": "Es",
+     "t": 19.37,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 19.53,
+   "end": 19.69,
+   "words": [
+    {
+     "text": "entrar",
+     "t": 19.53,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 19.69,
+   "end": 19.85,
+   "words": [
+    {
+     "text": "en",
+     "t": 19.69,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 19.85,
+   "end": 19.93,
+   "words": [
+    {
+     "text": "una",
+     "t": 19.85,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 19.93,
+   "end": 20.25,
+   "words": [
+    {
+     "text": "pestaña",
+     "t": 19.93,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 20.25,
+   "end": 20.33,
+   "words": [
+    {
+     "text": "y",
+     "t": 20.25,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 20.33,
+   "end": 20.57,
+   "words": [
+    {
+     "text": "tal",
+     "t": 20.33,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 20.57,
+   "end": 20.73,
+   "words": [
+    {
+     "text": "pero",
+     "t": 20.57,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 20.73,
+   "end": 21.29,
+   "words": [
+    {
+     "text": "igualmente",
+     "t": 20.73,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 21.29,
+   "end": 21.53,
+   "words": [
+    {
+     "text": "Que",
+     "t": 21.29,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 21.53,
+   "end": 21.69,
+   "words": [
+    {
+     "text": "tú",
+     "t": 21.53,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 21.69,
+   "end": 22.09,
+   "words": [
+    {
+     "text": "estés",
+     "t": 21.69,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 22.09,
+   "end": 22.57,
+   "words": [
+    {
+     "text": "editando",
+     "t": 22.09,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 22.57,
+   "end": 22.65,
+   "words": [
+    {
+     "text": "un",
+     "t": 22.57,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 22.65,
+   "end": 23.05,
+   "words": [
+    {
+     "text": "vídeo",
+     "t": 22.65,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 23.05,
+   "end": 23.05,
+   "words": [
+    {
+     "text": "o",
+     "t": 23.05,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 23.05,
+   "end": 23.37,
+   "words": [
+    {
+     "text": "haciendo",
+     "t": 23.05,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 23.37,
+   "end": 23.53,
+   "words": [
+    {
+     "text": "otra",
+     "t": 23.37,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 23.53,
+   "end": 23.77,
+   "words": [
+    {
+     "text": "cosa",
+     "t": 23.53,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 23.77,
+   "end": 24.09,
+   "words": [
+    {
+     "text": "mientras",
+     "t": 23.77,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 24.09,
+   "end": 24.25,
+   "words": [
+    {
+     "text": "él",
+     "t": 24.09,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 24.25,
+   "end": 24.41,
+   "words": [
+    {
+     "text": "está",
+     "t": 24.25,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 24.41,
+   "end": 24.73,
+   "words": [
+    {
+     "text": "haciendo",
+     "t": 24.41,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 24.73,
+   "end": 25.05,
+   "words": [
+    {
+     "text": "eso",
+     "t": 24.73,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 25.05,
+   "end": 25.29,
+   "words": [
+    {
+     "text": "es",
+     "t": 25.05,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 25.29,
+   "end": 25.53,
+   "words": [
+    {
+     "text": "tiempo",
+     "t": 25.29,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 25.53,
+   "end": 25.61,
+   "words": [
+    {
+     "text": "que",
+     "t": 25.53,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 25.61,
+   "end": 25.77,
+   "words": [
+    {
+     "text": "te",
+     "t": 25.61,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 25.77,
+   "end": 26.33,
+   "words": [
+    {
+     "text": "ahorras",
+     "t": 25.77,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 26.33,
+   "end": 26.89,
+   "words": [
+    {
+     "text": "totalmente",
+     "t": 26.33,
+     "accent": true
+    }
+   ]
+  },
+  {
+   "start": 26.89,
+   "end": 27.05,
+   "words": [
+    {
+     "text": "Otra",
+     "t": 26.89,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 27.05,
+   "end": 27.37,
+   "words": [
+    {
+     "text": "persona",
+     "t": 27.05,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 27.37,
+   "end": 27.45,
+   "words": [
+    {
+     "text": "me",
+     "t": 27.37,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 27.45,
+   "end": 27.69,
+   "words": [
+    {
+     "text": "dijo",
+     "t": 27.45,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 27.69,
+   "end": 27.85,
+   "words": [
+    {
+     "text": "también",
+     "t": 27.69,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 27.85,
+   "end": 27.93,
+   "words": [
+    {
+     "text": "que",
+     "t": 27.85,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 27.93,
+   "end": 28.09,
+   "words": [
+    {
+     "text": "le",
+     "t": 27.93,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 28.09,
+   "end": 28.25,
+   "words": [
+    {
+     "text": "está",
+     "t": 28.09,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 28.25,
+   "end": 28.89,
+   "words": [
+    {
+     "text": "ayudando",
+     "t": 28.25,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 28.89,
+   "end": 29.13,
+   "words": [
+    {
+     "text": "todos",
+     "t": 28.89,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 29.13,
+   "end": 29.21,
+   "words": [
+    {
+     "text": "los",
+     "t": 29.13,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 29.21,
+   "end": 29.45,
+   "words": [
+    {
+     "text": "días",
+     "t": 29.21,
+     "accent": true
+    }
+   ]
+  },
+  {
+   "start": 29.45,
+   "end": 29.61,
+   "words": [
+    {
+     "text": "a",
+     "t": 29.45,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 29.61,
+   "end": 30.01,
+   "words": [
+    {
+     "text": "contactar",
+     "t": 29.61,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 30.01,
+   "end": 30.17,
+   "words": [
+    {
+     "text": "con",
+     "t": 30.01,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 30.17,
+   "end": 30.57,
+   "words": [
+    {
+     "text": "marcas",
+     "t": 30.17,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 30.57,
+   "end": 30.73,
+   "words": [
+    {
+     "text": "que",
+     "t": 30.57,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 30.73,
+   "end": 30.81,
+   "words": [
+    {
+     "text": "es",
+     "t": 30.73,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 30.81,
+   "end": 30.89,
+   "words": [
+    {
+     "text": "lo",
+     "t": 30.81,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 30.89,
+   "end": 30.97,
+   "words": [
+    {
+     "text": "que",
+     "t": 30.89,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 30.97,
+   "end": 31.13,
+   "words": [
+    {
+     "text": "os",
+     "t": 30.97,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 31.13,
+   "end": 31.45,
+   "words": [
+    {
+     "text": "dije",
+     "t": 31.13,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 31.45,
+   "end": 31.53,
+   "words": [
+    {
+     "text": "al",
+     "t": 31.45,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 31.53,
+   "end": 32.01,
+   "words": [
+    {
+     "text": "principio",
+     "t": 31.53,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 32.01,
+   "end": 32.25,
+   "words": [
+    {
+     "text": "esto",
+     "t": 32.01,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 32.25,
+   "end": 32.33,
+   "words": [
+    {
+     "text": "al",
+     "t": 32.25,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 32.33,
+   "end": 32.65,
+   "words": [
+    {
+     "text": "final",
+     "t": 32.33,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 32.65,
+   "end": 32.81,
+   "words": [
+    {
+     "text": "os",
+     "t": 32.65,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 32.81,
+   "end": 33.21,
+   "words": [
+    {
+     "text": "quita",
+     "t": 32.81,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 33.21,
+   "end": 33.29,
+   "words": [
+    {
+     "text": "un",
+     "t": 33.21,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 33.29,
+   "end": 33.61,
+   "words": [
+    {
+     "text": "montón",
+     "t": 33.29,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 33.61,
+   "end": 33.85,
+   "words": [
+    {
+     "text": "de",
+     "t": 33.61,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 33.85,
+   "end": 34.33,
+   "words": [
+    {
+     "text": "tiempo",
+     "t": 33.85,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 34.33,
+   "end": 34.49,
+   "words": [
+    {
+     "text": "Y",
+     "t": 34.33,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 34.49,
+   "end": 34.81,
+   "words": [
+    {
+     "text": "ya",
+     "t": 34.49,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 34.81,
+   "end": 35.05,
+   "words": [
+    {
+     "text": "otra",
+     "t": 34.81,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 35.05,
+   "end": 35.37,
+   "words": [
+    {
+     "text": "chica",
+     "t": 35.05,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 35.37,
+   "end": 35.53,
+   "words": [
+    {
+     "text": "también",
+     "t": 35.37,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 35.53,
+   "end": 35.69,
+   "words": [
+    {
+     "text": "me",
+     "t": 35.53,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 35.69,
+   "end": 35.85,
+   "words": [
+    {
+     "text": "dijo",
+     "t": 35.69,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 35.85,
+   "end": 36.01,
+   "words": [
+    {
+     "text": "que",
+     "t": 35.85,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 36.01,
+   "end": 36.17,
+   "words": [
+    {
+     "text": "ya",
+     "t": 36.01,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 36.17,
+   "end": 36.25,
+   "words": [
+    {
+     "text": "se",
+     "t": 36.17,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 36.25,
+   "end": 36.41,
+   "words": [
+    {
+     "text": "lo",
+     "t": 36.25,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 36.41,
+   "end": 36.65,
+   "words": [
+    {
+     "text": "deja",
+     "t": 36.41,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 36.65,
+   "end": 36.75,
+   "words": [
+    {
+     "text": "todo",
+     "t": 36.65,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 36.75,
+   "end": 36.89,
+   "words": [
+    {
+     "text": "a",
+     "t": 36.75,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 36.89,
+   "end": 37.37,
+   "words": [
+    {
+     "text": "Claude",
+     "t": 36.89,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 37.37,
+   "end": 37.45,
+   "words": [
+    {
+     "text": "para",
+     "t": 37.37,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 37.45,
+   "end": 37.98,
+   "words": [
+    {
+     "text": "que",
+     "t": 37.45,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 37.98,
+   "end": 38.38,
+   "words": [
+    {
+     "text": "pueda",
+     "t": 37.98,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 38.38,
+   "end": 38.86,
+   "words": [
+    {
+     "text": "centrarse",
+     "t": 38.38,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 38.86,
+   "end": 39.02,
+   "words": [
+    {
+     "text": "en",
+     "t": 38.86,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 39.02,
+   "end": 39.34,
+   "words": [
+    {
+     "text": "editar",
+     "t": 39.02,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 39.34,
+   "end": 39.42,
+   "words": [
+    {
+     "text": "o",
+     "t": 39.34,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 39.42,
+   "end": 39.66,
+   "words": [
+    {
+     "text": "en",
+     "t": 39.42,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 39.66,
+   "end": 39.82,
+   "words": [
+    {
+     "text": "estar",
+     "t": 39.66,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 39.82,
+   "end": 39.9,
+   "words": [
+    {
+     "text": "con",
+     "t": 39.82,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 39.9,
+   "end": 40.14,
+   "words": [
+    {
+     "text": "la",
+     "t": 39.9,
+     "accent": false
+    }
+   ]
+  },
+  {
+   "start": 40.14,
+   "end": 41.26,
+   "words": [
+    {
+     "text": "peque",
+     "t": 40.14,
+     "accent": true
+    }
+   ]
+  }
+ ],
+ "punch": [
+  0.32,
+  2.8,
+  4.56,
+  6.8,
+  8.64,
+  10.96,
+  13.76,
+  16.24,
+  18.41,
+  20.73,
+  23.05,
+  25.29,
+  26.89,
+  29.13,
+  31.45,
+  33.85,
+  36.17,
+  38.38
+ ],
+ "cards": [
+  {
+   "type": "highlight",
+   "start": 0.2,
+   "end": 4.4,
+   "text": "las que tienen sentido",
+   "small": "no necesitas escribir a más marcas",
+   "y": 1060
+  },
+  {
+   "type": "handwrite",
+   "start": 6.7,
+   "end": 11.2,
+   "text": "biblioteca de Meta = horas",
+   "y": 1060,
+   "write": 1.5,
+   "quiet": true
+  },
+  {
+   "type": "planner",
+   "start": 11.4,
+   "end": 20.6,
+   "title": "antes, a mano",
+   "tag": "cada marca",
+   "items": [
+    "buscar sus anuncios",
+    "contar los activos",
+    "filtrar por activos"
+   ],
+   "checks": [
+    12.5,
+    14.1,
+    15.8
+   ],
+   "y": 1000,
+   "quiet": true
+  },
+  {
+   "type": "tag",
+   "start": 21.2,
+   "end": 26.5,
+   "text": "mientras, tú editas o grabas",
+   "y": 260
+  },
+  {
+   "type": "notes",
+   "start": 26.7,
+   "end": 37.25000000000001,
+   "text": "lo que me han dicho 💬\n«me ayuda todos los días a contactar con marcas»\n«se lo dejo a Claude y me centro en editar o en estar con la peque»",
+   "date": "quienes ya lo usan",
+   "y": 1000,
+   "write": 2.5,
+   "quiet": true
+  },
+  {
+   "type": "sticker",
+   "start": 37.35,
+   "end": 40.550000000000004,
+   "src": "stickers/recurso.png",
+   "x": 540,
+   "y": 400,
+   "size": 720,
+   "rotate": -2,
+   "sfx": {
+    "name": "tada",
+    "db": -13
+   }
+  },
+  {
+   "type": "cta",
+   "start": 37.550000000000004,
+   "end": 40.550000000000004,
+   "text": "escribe COMUNIDAD",
+   "quiet": true
+  }
+ ]
+}

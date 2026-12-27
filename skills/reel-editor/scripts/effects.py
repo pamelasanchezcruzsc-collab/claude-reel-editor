@@ -131,7 +131,7 @@ def render(kind, c, i, a, b, X):
         col = c.get("color", "#F5C3CA")
         front.append(f'<div id="{cid}" class="fx-hlw" style="top:{c.get("y", 1040)}px">'
                      + (f'<div class="fx-hs">{esc(c["small"])}</div>' if c.get("small") else "")
-                     + f'<span class="fx-hl"><i style="background:{col}"></i><b style="{font("head", 112)};color:{MAIN}">{esc(c["text"])}</b></span>'
+                     + f'<span class="fx-hl"><i style="background:{col}"></i><b style="{font("head", min(112, int(880 / (max(len(c["text"]), 1) * 0.64))))};color:{MAIN}">{esc(c["text"])}</b></span>'
                      + (f'<div class="fx-hs">{esc(c["small2"])}</div>' if c.get("small2") else "") + "</div>")
         quiet.append((a, b)); show(f"#{cid}", a, b)
         js.append(f'tl.fromTo("#{cid} .fx-hl b",{{opacity:0,y:20}},{{opacity:1,y:0,duration:0.25}},{q(a)});'
